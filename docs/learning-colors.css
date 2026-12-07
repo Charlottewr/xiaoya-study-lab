@@ -1,0 +1,39 @@
+:root {
+  --page: #f8f8f4;
+  --ink: #25342f;
+  --green: #205a48;
+  --muted: #58665e;
+  --line: #d8dfd8;
+  --mint: #e4f1e9;
+  --blue-ink: #275785;
+  --blue-wash: #e5eef8;
+  --amber-ink: #77460e;
+  --amber-wash: #fff2dc;
+  background: var(--page);
+  color: var(--ink);
+}
+body:has(.course-page), body:has(.daily-board) { background: var(--page); }
+aside { background: #193d34; color: #f6faf6; }
+.brand b,.brand span,aside button[aria-current],aside nav button[aria-current] {
+  background: #d6eadd; color: #183e30;
+}
+.card,.course-overview,.exam-sheet,.student-review { background-color: #fff; }
+.daily-board { --forest: var(--green); --sage: var(--mint); color: var(--ink); }
+.day-hero { background: linear-gradient(112deg,#e5efe7,#f4f6ee); }
+.day-card .day-black,.coach-card button,.subject-chips button[aria-pressed=true] { background: var(--green); }
+.coach-hint,.coach-card,.source,.feedback { color: #234936; background-color: var(--mint); }
+.feedback.wrong,.wrong { color: var(--amber-ink); background-color: var(--amber-wash); }
+[data-file-type="讲义"] { --chip-bg: var(--mint); --chip-ink: var(--green); }
+[data-file-type="试卷"] { --chip-bg: var(--blue-wash); --chip-ink: var(--blue-ink); }
+.sliders label:first-child { color: var(--green); }
+.sliders label:nth-child(2),.sliders label:nth-child(2) output { color: var(--blue-ink); }
+.sliders label:nth-child(2) input { accent-color: var(--blue-ink); }
+.qb-card{display:grid;gap:.5rem;text-align:left;padding:1.3rem 2rem;background:#245eb4;color:white;border-radius:16px;margin:1rem 0}.qb-card b{font-size:1.45rem}.qb-card:hover{background:#194e9b;color:white}#math-bank{background:#fafbf8;padding:1rem;overflow:auto}#math-bank .row{flex-wrap:wrap;margin:.8rem 0}#math-bank [aria-pressed=true]{background:#235743;color:white}.qb-layout{display:grid;grid-template-columns:minmax(180px,31%) 1fr;gap:1rem}.qb-option{display:block;width:100%;margin:.6rem 0;text-align:left}.qb-option:disabled{opacity:.85}#math-bank:fullscreen{height:100vh}@media(max-width:720px){.qb-layout{grid-template-columns:1fr}}
+
+/* Chapter navigation */
+#math-bank{background:#fff;color:#202b30;border-radius:20px;padding:clamp(14px,2.5vw,36px);font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+#math-bank>h1{font-size:clamp(26px,3vw,39px);letter-spacing:-.045em;margin:0}
+#math-bank>p{font-size:14px;color:#62716e;margin:.45rem 0 1.3rem}
+#math-bank .metro-tabs{gap:7px;margin-bottom:14px}
+#math-bank .metro-tabs button{border-radius:24px;padding:7px 15px;font-size:14px;font-weight:550;background:#f1f3f3;color:#35464b}
+#math-bank .metro-tabs [aria-pressed=true]{background:#2762ba;color:white}

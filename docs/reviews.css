@@ -1,0 +1,18 @@
+body:has(.course-page){background:#fff}
+.review-bar,.review-actions,.review-by,.exam-scores,.overall{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.review-bar{justify-content:space-between;margin:24px 0 17px;color:#191919}
+.review-bar .course-switch{margin:0;background:#f0efed}
+.course-switch button{color:#6a6865}.course-switch button[aria-pressed=true]{color:#151515}
+.review-bar b{border-radius:30px;padding:2px 8px;background:#efeeec;font-size:.85em}
+.review-actions select{width:clamp(140px,15vw,230px);border:1px solid #dfdeda;border-radius:30px;padding:10px 16px}
+.review-submit{background:#111;color:white;border-radius:30px;padding:11px 20px}.review-submit b{background:#333;margin-left:5px}
+.reviews{color:#161616}.review-count,.rating-summary,.student-review>small{color:#75726d}
+.rating-summary,.student-review{border:1px solid #e5e3df;border-radius:16px;background:white}
+.rating-summary{display:flex;align-items:center;flex-wrap:wrap;gap:clamp(32px,5vw,76px);padding:26px;margin:20px 0 28px;line-height:1.85}
+.overall strong{font-size:40px;color:#171717;line-height:1.5}.star-line{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;vertical-align:middle}
+.star-line>span{color:#4082ff;letter-spacing:2px;font-size:1.12em;line-height:1}.star-line i{color:#a39f98;font-style:normal}.star-line small{font-size:14px;color:#77746f}
+.dimension-list>div{display:grid;grid-template-columns:86px auto;align-items:center}
+.student-review{padding:20px;margin:12px 0}.review-by{gap:8px}.review-by span{border:1px solid #e6e5e1;border-radius:20px;padding:2px 10px;color:#696761;font-size:14px}.review-by .thumb{background:#f1fae7;border-color:transparent;color:#334222}.review-by small{color:#76736e;font-size:12px}
+.exam-feel{background:#f7f7f6;border-radius:14px;margin-top:16px;padding:15px}.exam-feel p{margin:12px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}.exam-scores{gap:12px 22px;color:#625f5b}
+.review-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:650px){.review-actions{width:100%}.review-actions select{flex:1}.rating-summary{gap:14px 28px;padding:18px}.student-review{padding:14px}.review-bar{gap:10px}}

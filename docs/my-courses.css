@@ -1,0 +1,59 @@
+body:has(.my-courses),body:has(.shelf-study){background:#fff}
+body.daily:has(.my-courses) #content{max-width:1320px;padding:clamp(22px,3vw,48px) clamp(18px,4vw,60px) 54px}
+.my-courses,.shelf-study{color:#1c1d21;font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+.my-courses h1{display:flex;align-items:center;gap:14px;font-size:clamp(31px,3vw,44px);letter-spacing:-.045em;margin:0 0 26px}
+.shelf-icon{flex:none;vertical-align:middle}.my-courses h1>.shelf-icon{width:35px;height:35px;color:#7548b4}
+.shelf-banner,.shelf-hero-foot,.shelf-actions,.shelf-section-title,.shelf-panel h2,.course-title-row,.course-enrolled,.shelf-tags,.shelf-progress{display:flex;align-items:center;gap:12px}
+.shelf-banner,.shelf-section-title,.course-title-row,.shelf-hero-foot{justify-content:space-between}
+.shelf-banner{padding:14px 21px;margin-bottom:24px;border-radius:18px;background:#f6f6f4;font-size:16px}
+.my-courses .shelf-black,.shelf-study .shelf-black,.course-page .course-join{background:#171719;color:white;border-radius:24px;padding:9px 18px;font-weight:630}
+.shelf-hero{background:#f5f2fb;border-radius:25px;padding:clamp(21px,2.2vw,33px);position:relative}
+.shelf-picker{position:relative;display:inline-flex;align-items:center;gap:8px;max-width:100%;font-size:clamp(25px,2.4vw,37px);line-height:1.25;letter-spacing:-.04em}
+.shelf-picker>strong{overflow-wrap:anywhere}.shelf-picker>svg{color:#7548b4}
+.shelf-picker select{position:absolute;inset:0;cursor:pointer;opacity:0;width:100%;height:100%;font-size:16px}
+.shelf-picker:focus-within{outline:2px solid #7753ad;outline-offset:5px;border-radius:5px}
+.shelf-subject{margin:7px 0;color:#606069}.shelf-peers{font-size:14px;color:#50525a;margin:0 0 12px}
+.shelf-peers small{font-size:12px;color:#66636c;margin-left:4px}
+.shelf-tags{margin:11px 0 20px}.shelf-tags>span{display:inline-block;border-radius:20px;background:#eaf3df;color:#386c34;font-size:14px;padding:3px 10px}
+.my-courses .shelf-next{position:absolute;right:-12px;top:46%;border:1px solid #e6e4e8;background:white;color:#37333d;border-radius:50%;width:35px;height:35px;padding:0;box-shadow:0 2px 7px #21113611}
+.shelf-hero-foot{border-top:1px solid #dedbe5;padding-top:18px;gap:14px;flex-wrap:wrap}
+.shelf-progress{gap:9px;flex-wrap:wrap;font-size:13px;color:#575660}
+.shelf-progress progress{appearance:none;width:clamp(70px,10vw,145px);height:7px;border:0;background:white;border-radius:6px;overflow:hidden;accent-color:#222}
+.shelf-progress progress::-webkit-progress-bar{background:#fff}.shelf-progress progress::-webkit-progress-value{background:#232323;border-radius:6px}.shelf-progress progress::-moz-progress-bar{background:#232323}
+.shelf-actions{gap:9px;flex-wrap:wrap}.shelf-actions button{display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.my-courses .shelf-resume{background:transparent;border:1px solid #dcd9e5;border-radius:24px;padding:8px 16px;color:#25232b;max-width:min(100%,350px)}
+.shelf-resume>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.shelf-panels{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr);gap:14px;margin:14px 0 28px}
+.shelf-panel{background:#f7f7f5;padding:17px 20px 19px;border-radius:20px;min-width:0}
+.shelf-panel h2{color:#67676e;font-size:15px;font-weight:600;margin:0 0 12px;gap:7px}
+.shelf-panel h2 span{margin-left:auto;font-weight:550;color:#5d4490;font-size:13px}
+.shelf-panel>button{display:flex;width:100%;text-align:left;align-items:baseline;justify-content:space-between;gap:7px;background:transparent;color:#29272e;border-radius:6px;padding:6px 0;font-size:15px}
+.shelf-panel>button:hover b{text-decoration:underline}.shelf-panel>button span,.shelf-panel>small,.shelf-panel>p{color:#686970;font-size:13px;font-weight:450}.shelf-panel>small{display:block;margin-top:10px}
+.shelf-bars{display:flex;gap:2px;border-radius:7px;height:10px;overflow:hidden;margin:5px 0 13px}
+.shelf-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 18px}
+.shelf-legend>div{display:flex;align-items:center;gap:6px;font-size:13px}.shelf-legend i{width:8px;height:8px;border-radius:50%}.shelf-legend small{margin-left:auto;color:#69666c;font-size:12px}.shelf-legend b{min-width:30px;text-align:right;color:#64468d}
+.shelf-section-title{margin-bottom:12px}.shelf-section-title h2,.shelf-study h2{font-size:20px;margin:0}.shelf-section-title small,.shelf-study h2 small{font-size:13px;margin-left:5px;color:#707078;font-weight:450}
+.course-link,.course-page .course-link,.my-courses .course-link,.shelf-study .course-link{background:transparent;color:#3867ae;font-weight:570;font-size:14px;padding:5px 3px}
+.shelf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.my-courses .shelf-file{min-width:0;overflow:hidden;display:flex;flex-direction:column;background:#fff;color:#1f2226;text-align:left;padding:0;border:1px solid #e4e5e8;border-radius:17px;transition:box-shadow .15s,border-color .15s}
+.shelf-file:hover{border-color:#b9c8df;box-shadow:0 5px 15px #292b4812;filter:none}
+.shelf-cover{width:100%;height:clamp(118px,10.5vw,162px);display:flex;flex-direction:column;overflow:hidden}
+.shelf-bank-cover{justify-content:space-between;background:#3b7ee1;color:white;padding:17px 18px}
+.shelf-bank-cover>.shelf-icon{width:25px;height:25px}.shelf-chapters{display:flex;flex-wrap:wrap;gap:5px}
+.shelf-chapters i{color:#2864be;background:#fff;border-radius:7px;min-width:27px;line-height:26px;text-align:center;font-size:13px;font-style:normal}
+.shelf-document{padding:13px 17px;border-bottom:1px solid #ececf0;background:linear-gradient(145deg,#fff 15%,var(--chip-bg,#eef1f6) 190%)}
+.shelf-document.is-exam{background:#fff}.sheet-head{display:flex;justify-content:space-between;align-items:center;color:#717780;font-size:12px;border-bottom:1px solid #e7e9eb;padding-bottom:5px;line-height:1.4}.sheet-head i{font-style:normal;font-weight:450}
+.shelf-document>b{margin:7px 0 4px;font-size:clamp(15px,1.25vw,19px);line-height:1.35;font-family:Georgia,"Songti SC","SimSun",serif}
+.sheet-lines{display:grid;gap:2px;min-height:0;overflow:hidden}.sheet-lines>span{font-size:12px;line-height:1.4;color:#636874;font-weight:400;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.shelf-card-body{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:14px 16px;gap:4px}
+.shelf-card-body strong{font-size:16px}.shelf-card-body small{color:#646974;font-size:13px;font-weight:450}
+.shelf-card-body em{font-size:12px;font-weight:600;font-style:normal;border-radius:20px;background:var(--chip-bg,#e8f0fe);color:var(--chip-ink,#345fa5);margin:8px 0 0;padding:2px 9px}
+.shelf-personal{margin-top:24px;padding-top:12px;border-top:1px solid #e8e8e6}
+.course-title-row{margin:8px 0 16px;flex-wrap:wrap}.course-page .course-title-row h1{margin:0}.course-enrolled{gap:10px;flex-wrap:wrap}.course-enrolled>span{font-size:14px;color:#34634c;background:#e9f3e9;padding:6px 11px;border-radius:18px}
+.catalog-matches{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.shelf-study h1{margin:12px 0 18px}.shelf-study h1 small{font-size:16px;color:#7050a3}.shelf-study h2{margin:22px 0 10px}.study-rows{display:grid;gap:6px}
+.study-rows button{display:flex;align-items:center;gap:16px;text-align:left;background:white;border:1px solid #e1e2e6;border-radius:11px;padding:11px 15px;color:#24262b}.study-rows small{color:#7654a0;font-size:13px;min-width:45px}
+.course-return{margin-right:7px}
+@media(max-width:900px){.shelf-grid{gap:10px}.shelf-legend{grid-template-columns:1fr}.shelf-panels{grid-template-columns:1fr 1fr}.shelf-actions{max-width:100%}}
+@media(max-width:640px){body.daily:has(.my-courses) #content{padding:20px 15px 40px}.shelf-banner{padding:12px 14px;gap:8px;font-size:14px}.shelf-banner button{white-space:nowrap}.shelf-panels{grid-template-columns:1fr}.shelf-legend{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf-picker{font-size:23px}.shelf-card-body,.shelf-document{padding:10px}.shelf-section-title{align-items:baseline}.shelf-section-title small{display:block;margin-left:0}.shelf-next{right:-5px!important}}
+@media(max-width:380px){.shelf-grid{grid-template-columns:1fr}}
